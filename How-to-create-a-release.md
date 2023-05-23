@@ -1,13 +1,35 @@
 # Pre-Release
+## Install and Test OpenAPI Generator via Docker
+Run the OpenAPI Generator using Docker to test how the github workflow `generate-clients.tml` action will behave. 
+To install use:
+```sh
+docker pull openapitools/openapi-generator-cli
+```
+To run, we need to bind a local directory to the docker via the -v option. The following example mounts the directory `local` found in the current directory and saves the outputs to that directory. It also uses the the API specification, templates and configuration files located in the /local directory.
+```sh
+docker run --rm -v %cd%/local:/local openapitools/openapi-generator-cli generate -i local/eMASSRestOpenApi-v3.9.yaml -g python -t local/templates/python/mustache -c local/templates/python_config.json -o /local/out/python/mustache
+```
+The above example generates a python client based on the `eMASSRestOpenApi-v3.9.yaml` API specification, it used the json and mustache configuration files located in the templates directory. See the [OpenAPITools](https://github.com/OpenAPITools/openapi-generator/) for details.
+
+## Create a Branch
+ * Branch from the main
+ * Create a pull request (PR)
+ * Clone the PR locally
+
+## Make Updates to API Specification
 * Make the necessary code updates to the eMASS API specification file
   * eMASSRestOpenApi.yaml
+## Update the Packages Version
 * Make the necessary changes (update the version) to the clients generation configuration files:
   * Ruby (`src/openapi/templates/ruby/ruby-generator-config.json`)
   * Typescript(`src/openapi/templates/typescript/typescript-generator-config.json`)
+  * Python (`src/openapi/templates/python/python-generator-config.json`)
+## Push and Merge the PR
+* Push the updates to the working branch
 * Merge the working branch with main branch
 * Ensure that all of the github action pass
 
-**Note** Changes to the API specifications file will generated the clients API code (`ruby` and `typescript`) when merging with the main branch.
+**Note** Changes to the API specifications file will generated the clients API code (`ruby`, `typescript`, and `python`) when merging with the main branch.
 
 # Release
 * Go to the [Releases page](https://github.com/mitre/emass_client/releases) 
