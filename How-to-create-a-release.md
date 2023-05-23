@@ -27,7 +27,7 @@ The above example generates a python client based on the `eMASSRestOpenApi-v3.9.
 ## Push and Merge the PR
 * Push the updates to the working branch
 * Merge the working branch with main branch
-* Ensure that all of the github action pass
+* Ensure that all of the GitHub actions pass
 
 **Note** Changes to the API specifications file will generated the clients API code (`ruby`, `typescript`, and `python`) when merging with the main branch.
 
