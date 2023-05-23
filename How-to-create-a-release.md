@@ -44,7 +44,7 @@ The above example generates a python client based on the `eMASSRestOpenApi-v3.9.
 
 ![image](https://user-images.githubusercontent.com/13986875/191619485-93518d0c-95b9-4e07-86e6-33ab5b13a2ca.png)
 
-**Note** A release action fires the Build and Release of the API clients (`ruby` and `typescript`) executable to the appropriate registries.
+**Note** A release action fires the Build and Release of the API clients (`ruby`, `typescript`, and `python`) executable to the appropriate registries.
 
 # Post-Release
 * Verify that the following emass_client packages were generated and release to the appropriate registries:
