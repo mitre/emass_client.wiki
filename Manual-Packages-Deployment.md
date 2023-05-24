@@ -1,4 +1,7 @@
-## Python Package to [PyPIRegistry](https://pypi.org/manage/project/emass-client-api/releases/)
+### Python Package to [PyPIRegistry](https://pypi.org/manage/project/emass-client-api/releases/)
+<details>
+  <summary>Instruction</summary>
+
 To manually deploy a python package to PyPI the follow tools are required
   * python or python3
   * pip or python3-pip
@@ -35,7 +38,14 @@ Once these tools are install follow these steps:
   * **Step 3** - Verify that the package available in PyPI
 
     Go to [PyPI registry](https://pypi.org/manage/project/emass-client-api/releases/) and make sure that the package is available
+</details>
 
-## Typescript Package to [NpmRegistry](https://www.npmjs.com/package/@mitre/emass_client)
+### Typescript Package to [NpmRegistry](https://www.npmjs.com/package/@mitre/emass_client)
+<details>
+  <summary>Instruction</summary>
+</details>
 
-## Ruby Package to [RubyGems](https://rubygems.org/gems/emass_client)
+### Ruby Package to [RubyGems](https://rubygems.org/gems/emass_client)
+<details>
+  <summary>Instruction</summary>
+</details>
