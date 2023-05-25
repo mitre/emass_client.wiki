@@ -1,15 +1,4 @@
 # Pre-Release
-## Install and Test OpenAPI Generator via Docker
-Run the OpenAPI Generator using Docker to test how the github workflow `generate-clients.tml` action will behave. 
-To install use:
-```sh
-docker pull openapitools/openapi-generator-cli
-```
-To run, we need to bind a local directory to the docker via the -v option. The following example mounts the directory `local` found in the current directory and saves the outputs to that directory. It also uses the the API specification, templates and configuration files located in the /local directory.
-```sh
-docker run --rm -v %cd%/local:/local openapitools/openapi-generator-cli generate -i local/eMASSRestOpenApi-v3.9.yaml -g python -t local/templates/python/mustache -c local/templates/python_config.json -o /local/out/python/mustache
-```
-The above example generates a python client based on the `eMASSRestOpenApi-v3.9.yaml` API specification, it used the json and mustache configuration files located in the templates directory. See the [OpenAPITools](https://github.com/OpenAPITools/openapi-generator/) for details.
 
 ## Create a Branch
  * Branch from the main
@@ -24,6 +13,28 @@ The above example generates a python client based on the `eMASSRestOpenApi-v3.9.
   * Ruby (`src/openapi/templates/ruby/ruby-generator-config.json`)
   * Typescript(`src/openapi/templates/typescript/typescript-generator-config.json`)
   * Python (`src/openapi/templates/python/python-generator-config.json`)
+
+## Generate Clients using OpenAPI Generator via Docker
+Run the OpenAPI Generator using Docker to test how the github workflow `generate-clients.yml` action will behave.
+
+To install use:
+```sh
+docker pull openapitools/openapi-generator-cli
+```
+To run, we need to bind a local directory to the docker via the -v option. The following example mounts the directory `local` found in the current directory (where docker is being started) and saves the outputs to that directory. It also uses the the API specification, templates (-t) and configuration (-c) files located in the /local directory.
+
+Where:
+* -t Directory where the modified templates are locate
+* -c The configuration file (defines the packages name, version, and other settings)
+* -i The API specification file (.yaml)
+* -o The output directory
+```sh
+docker run --rm -v %cd%/local:/local openapitools/openapi-generator-cli generate -i local/eMASSRestOpenApi-v3.9.yaml -g python -t local/templates/python/mustache -c local/templates/python_config.json -o /local/out/python/mustache
+```
+The above example generates a python client based on the `eMASSRestOpenApi-v3.9.yaml` API specification, uses the json and mustache configuration files located in the templates directory. See the [OpenAPITools](https://github.com/OpenAPITools/openapi-generator/) for details.
+
+Once the clients are generated and verified that they contain the new API specification modifications it is safe to push and merge the PR
+
 ## Push and Merge the PR
 * Push the updates to the working branch
 * Merge the working branch with main branch
@@ -44,7 +55,7 @@ The above example generates a python client based on the `eMASSRestOpenApi-v3.9.
 
 ![image](https://user-images.githubusercontent.com/13986875/191619485-93518d0c-95b9-4e07-86e6-33ab5b13a2ca.png)
 
-**Note** A release action fires the Build and Release of the API clients (`ruby`, `typescript`, and `python`) executable to the appropriate registries.
+**Note** A release action fires the Build and Release of the API clients (`ruby`, `typescript`, and `python`) executable to the appropriate registries. These are the same clients that were generated previously locally.
 
 # Post-Release
 * Verify that the following emass_client packages were generated and release to the appropriate registries:
