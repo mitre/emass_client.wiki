@@ -43,6 +43,11 @@ Once these tools are install follow these steps:
 ### Typescript Package to [NpmRegistry](https://www.npmjs.com/package/@mitre/emass_client)
 <details>
   <summary>Instruction</summary>
+
+To manually deploy (push) a npm packahe to the registry follow these steps:
+  * **Step 1** - [Authenticating with a personal access token](https://docs.github.com/en/packages/working-with-a-github-packages-registry/working-with-the-npm-registry#authenticating-with-a-personal-access-token)
+    - You will need a personn
+
 </details>
 
 ### Ruby Package to [RubyGems](https://rubygems.org/gems/emass_client)
