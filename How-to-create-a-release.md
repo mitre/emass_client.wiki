@@ -21,7 +21,7 @@ To install use:
 ```sh
 docker pull openapitools/openapi-generator-cli
 ```
-To run, we need to bind a local directory to the docker via the -v option. The following example mounts the directory `local` found in the current directory (where docker is being started) and saves the outputs to that directory. It also uses the the API specification, templates (-t) and configuration (-c) files located in the /local directory.
+To run, we need to bind a local directory to the docker via the -v option. The following example mounts the directory `local` found in the current directory (where docker is being started) and is used the directory for all input/output content (templates, API specification yml file). It also uses the the API specification, templates (-t) and configuration (-c) files located in the /local directory.
 
 Where:
 * -t Directory where the modified templates are locate
