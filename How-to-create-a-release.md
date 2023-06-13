@@ -55,6 +55,20 @@ Once the clients are generated and verified that they contain the new API specif
 
 ![image](https://user-images.githubusercontent.com/13986875/191619485-93518d0c-95b9-4e07-86e6-33ab5b13a2ca.png)
 
+* Add the release notes, use the following headers:
+    ## What's New
+      - [Add text here]
+    ## What Changed
+      - [Add text here]
+
+* Ensure the `Set as the latest release` option is selected
+
+![image](https://github.com/mitre/emass_client/assets/13986875/54a24d66-b313-48fd-aee1-5d5b218e2029)
+
+* Click the `Publish release` button
+
+![image](https://github.com/mitre/emass_client/assets/13986875/e9440a25-993e-4132-b72a-5baf8bd13ece)
+
 **Note** A release action fires the Build and Release of the API clients (`ruby`, `typescript`, and `python`) executable to the appropriate registries. These are the same clients that were generated previously locally.
 
 # Post-Release
