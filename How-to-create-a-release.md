@@ -75,5 +75,5 @@ Once the clients are generated and verified that they contain the new API specif
 * Verify that the following emass_client packages were generated and release to the appropriate registries:
   * [RubyGems](https://rubygems.org/gems/emass_client)
   * [NpmRegistry](https://www.npmjs.com/package/@mitre/emass_client)
-  * [PiPY](https://pypi.org/manage/project/emass-client-api/releases/)
+  * [PyPi](https://pypi.org/manage/project/emass-client-api/releases/)
 * Verify that the [latest release version](https://github.com/mitre/emass_client/releases) is the one just created 
