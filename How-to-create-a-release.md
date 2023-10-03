@@ -15,24 +15,26 @@
   * Python (`src/openapi/templates/python/python-generator-config.json`)
 
 ## Generate Clients using OpenAPI Generator via Docker
-Run the OpenAPI Generator using Docker to test how the github workflow `generate-clients.yml` action will behave.
+Run the OpenAPI Generator using Docker to test how the github workflow [generate-clients.yml](https://github.com/mitre/emass_client/blob/main/.github/workflows/generate-clients.yml) action will behave.
 
-To install use:
+### To install use:
 ```sh
 docker pull openapitools/openapi-generator-cli
 ```
+### To test use:
 To run, we need to bind a local directory to the docker via the -v option.<br>
 The following example mounts the directory `local` located in the current directory (where docker is started).<br>
 The bound directory is used for all input/output content to include the API specification file, the templates (-t) and the configuration (-c) files.
 
+```sh
+docker run --rm -v %cd%/local:/local openapitools/openapi-generator-cli generate -i local/eMASSRestOpenApi-v3.11.yaml -g python -t local/templates/python/mustache -c local/templates/python_config.json -o /local/out/python/mustache
+```
 Where:
 * -t Directory where the modified templates are locate
 * -c The configuration file (defines the packages name, version, and other settings)
 * -i The API specification file (.yaml)
 * -o The output directory
-```sh
-docker run --rm -v %cd%/local:/local openapitools/openapi-generator-cli generate -i local/eMASSRestOpenApi-v3.11.yaml -g python -t local/templates/python/mustache -c local/templates/python_config.json -o /local/out/python/mustache
-```
+
 The above example generates a python client based on the `eMASSRestOpenApi-v3.11.yaml` API specification, and uses the json and mustache configuration files located in the templates directory. See the [OpenAPITools](https://github.com/OpenAPITools/openapi-generator/) for details.
 
 Once the clients are generated and verified that they contain the new API specification modifications it is safe to push and merge the PR
