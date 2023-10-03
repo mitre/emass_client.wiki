@@ -9,7 +9,7 @@
 * Make the necessary code updates to the eMASS API specification file
   * eMASSRestOpenApi.yaml
 ## Update the Packages Version
-* Make the necessary changes (update the version) to the clients generation configuration files:
+* Make the necessary changes (update the version field) of the clients generation configuration files:
   * Ruby (`src/openapi/templates/ruby/ruby-generator-config.json`)
   * Typescript(`src/openapi/templates/typescript/typescript-generator-config.json`)
   * Python (`src/openapi/templates/python/python-generator-config.json`)
@@ -21,7 +21,9 @@ To install use:
 ```sh
 docker pull openapitools/openapi-generator-cli
 ```
-To run, we need to bind a local directory to the docker via the -v option. The following example mounts the directory `local` found in the current directory (where docker is being started) and is used the directory for all input/output content (templates, API specification yml file). It also uses the the API specification, templates (-t) and configuration (-c) files located in the /local directory.
+To run, we need to bind a local directory to the docker via the -v option.<br>
+The following example mounts the directory `local` located in the current directory (where docker is started).<br>
+The bound directory is used for all input/output content to include the API specification file, the templates (-t) and the configuration (-c) files.
 
 Where:
 * -t Directory where the modified templates are locate
@@ -29,9 +31,9 @@ Where:
 * -i The API specification file (.yaml)
 * -o The output directory
 ```sh
-docker run --rm -v %cd%/local:/local openapitools/openapi-generator-cli generate -i local/eMASSRestOpenApi-v3.9.yaml -g python -t local/templates/python/mustache -c local/templates/python_config.json -o /local/out/python/mustache
+docker run --rm -v %cd%/local:/local openapitools/openapi-generator-cli generate -i local/eMASSRestOpenApi-v3.11.yaml -g python -t local/templates/python/mustache -c local/templates/python_config.json -o /local/out/python/mustache
 ```
-The above example generates a python client based on the `eMASSRestOpenApi-v3.9.yaml` API specification, uses the json and mustache configuration files located in the templates directory. See the [OpenAPITools](https://github.com/OpenAPITools/openapi-generator/) for details.
+The above example generates a python client based on the `eMASSRestOpenApi-v3.11.yaml` API specification, and uses the json and mustache configuration files located in the templates directory. See the [OpenAPITools](https://github.com/OpenAPITools/openapi-generator/) for details.
 
 Once the clients are generated and verified that they contain the new API specification modifications it is safe to push and merge the PR
 
@@ -40,7 +42,7 @@ Once the clients are generated and verified that they contain the new API specif
 * Merge the working branch with main branch
 * Ensure that all of the GitHub actions pass
 
-**Note** Changes to the API specifications file will generated the clients API code (`ruby`, `typescript`, and `python`) when merging with the main branch.
+**Note** Changes to the API specifications file forces the generation of the clients API code (`ruby`, `typescript`, and `python`) when merging with the main branch.
 
 # Release
 * Go to the [Releases page](https://github.com/mitre/emass_client/releases) 
