@@ -11,4 +11,4 @@
 ### Table of Content
 * [Home](https://github.com/mitre/emass_client/wiki)
 * [Architecture Diagram](https://github.com/mitre/emass_client/wiki/Architecture-Diagram)
-* [How to create a release](https://github.com/mitre/emasser/wiki/How-to-create-a-release)
+* [How to create a release](https://github.com/mitre/emass_client/wiki/How-to-create-a-release)
