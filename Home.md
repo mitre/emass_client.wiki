@@ -7,13 +7,4 @@ For developers detailed instruction on how to build an eMASS API client referenc
 
 To interact with the API’s resources without having any of the implementation logic in place, via the [**Prism  API Mock Server**](https://mitre.stoplight.io/docs/emasser/c48309f365cf1-enterprise-mission-assurance-support-service-e-mass) or local mock servers (see developers instructions).
 
-### Release History
-* [Latest](https://github.com/mitre/emass_client/releases/latest)
-* [3.12.0](https://github.com/mitre/emass_client/releases/tag/3.12.0) 
-* [3.10.1](https://github.com/mitre/emass_client/releases/tag/3.10.1)
-* [3.10.0](https://github.com/mitre/emass_client/releases/tag/3.10.0)
-* [3.9.1](https://github.com/mitre/emass_client/releases/tag/3.9.1)
-* [3.4.1](https://github.com/mitre/emass_client/releases/tag/3.4.1)
-* [3.4.0](https://github.com/mitre/emass_client/releases/tag/3.4.0)
-* [1.0.6](https://github.com/mitre/emass_client/releases/tag/1.0.6)
-* [1.0.4](https://github.com/mitre/emass_client/releases/tag/1.0.4)
+### [Releases History](https://github.com/mitre/emass_client/releases)
