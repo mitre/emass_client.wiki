@@ -3,6 +3,8 @@ The eMASS client repository (```emass_client```) maintains the Enterprise Missio
 ## Documentation
 For detail content information about the `eMASS` API references the [**eMASS API Specification**](https://mitre.github.io/emass_client/docs/redoc/) page.
 
-For developers detailed instruction on how to build an eMASS API client references the [Developers Instruction](docs/developers.md) page.
+For developers detailed instruction on how to build an eMASS API client references the [Developers Instruction](https://mitre.github.io/emass_client/docs/developers.html) page.
 
-To interact with the API’s resources without having any of the implementation logic in place, via [hosted](https://mitre.stoplight.io/docs/emasser/c48309f365cf1-enterprise-mission-assurance-support-service-e-mass) or local mock servers.
+To interact with the API’s resources without having any of the implementation logic in place, via [hosted](https://mitre.stoplight.io/docs/emasser/c48309f365cf1-enterprise-mission-assurance-support-service-e-mass) or local mock servers (see developers instructions).
+
+### Release History
