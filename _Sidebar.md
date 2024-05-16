@@ -12,3 +12,4 @@
 * [Home](https://github.com/mitre/emass_client/wiki)
 * [Architecture Diagram](https://github.com/mitre/emass_client/wiki/Architecture-Diagram)
 * [How to create a release](https://github.com/mitre/emass_client/wiki/How-to-create-a-release)
+* [Manual Packages Deployment](https://github.com/mitre/emass_client/wiki/Manual-Packages-Deployment)
