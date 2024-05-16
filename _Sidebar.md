@@ -4,7 +4,7 @@
 
 ***<h2>eMASS API Specification</h2>***
 
-***<p style="text-align: center;">Automates the generation of eMASS API clients</p>***
+***Automates the generation of eMASS API clients***
 </div>
 
 ***
