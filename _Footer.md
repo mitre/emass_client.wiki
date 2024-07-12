@@ -1,1 +1,1 @@
-Creating eMASS APIs the easy way
+Creating eMASS API clients the easy way
