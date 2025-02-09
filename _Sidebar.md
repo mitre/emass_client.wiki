@@ -10,7 +10,7 @@
 ***
 ### Table of Contents
 * [Home](https://github.com/mitre/emass_client/wiki)
-* [How to update API specification](https://github.com/mitre/emass_client/wiki/Update-API-specification)
+* [Update `emass_client` specification](https://github.com/mitre/emass_client/wiki/Update-%60emass_client%60-with-New-API-Specification)
 * [Architecture Diagram](https://github.com/mitre/emass_client/wiki/Architecture-Diagram)
 * [How to create a release](https://github.com/mitre/emass_client/wiki/How-to-create-a-release)
 * [Manual Packages Deployment](https://github.com/mitre/emass_client/wiki/Manual-Packages-Deployment)
