@@ -1,5 +1,5 @@
-# Update `emass_clien` to new or updated eMASS API specification
-This wiki page documents the process of updating the `emass_clinet` when the eMASS API specification changes.
+# Update `emass_client` to new or updated eMASS API specification
+This wiki page documents the process of updating the `emass_client` when the eMASS API specification changes.
 
 ## Useful Links
 - [GitHub Action Generator](https://github.com/marketplace/actions/generate-client-library-w-the-openapitools-generator)
