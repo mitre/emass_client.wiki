@@ -19,6 +19,7 @@ This wiki page documents the process of updating the `emass_client` when the eMA
 
 ---
 ## Generate Clients
+
 Ruby (example shows using openapi_generator version 7.9.0)
 ```java
 java -jar openapi_generators\openapi-generator-cli-7.9.0.jar generate -i eMASS_API_yaml\eMASSRestOpenApi-v3.22.yaml -g ruby -t templates\ruby -c templates\gem_config.json -o output\ruby\7.9.0
@@ -50,3 +51,6 @@ docker run --rm -v %cd%/local:/local openapitools/openapi-generator-cli generate
 docker run --rm -v %cd%/local:/local openapitools/openapi-generator-cli generate -i local/eMASSRestOpenApi-v3.22.yaml -g python -t local/templates/python/mustache -c local/templates/python_config.json -o /local/out/python/3.22
 ```
 
+## Local Directory Structure
+
+<img align="center" width="450" height="625" src="https://github.com/user-attachments/assets/5fa59e61-bf00-4262-9a94-bb375e346a3f">
