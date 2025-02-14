@@ -1,5 +1,24 @@
-# Update `emass_client` to new or updated eMASS API specification
+# Update `emass_client` with new or updated eMASS API specification
 This wiki page documents the process of updating the `emass_client` when the eMASS API specification changes.
+
+## Prepare the Development Environment
+1. Clone the [emass_client repo](https://github.com/mitre/emass_client) to the local computer
+2. Create a [Local Directory Structure](#local-directory-structure) (not inside the cloned repo)
+3. Copy the emass_client yaml (eMASSRestOpenApi-vx.xx.yaml) specification file from the cloned emass_client repo in the dev root directory
+   - Updates to the specification file is done in this directory
+4. In the template root directory place the generator configuration files found in the [emass_client repo - templates](https://github.com/mitre/emass_client/tree/main/src/openapi/templates):
+   - ruby-generator-config.json
+   - python-generator-config.json
+   - typescript-generator-config.json
+5. Copy the logic-less templating mustache files (from the emass_client repo) to the appropriate directory (template/ruby to local/ruby, etc)
+   - These files may need to be updated based on the new logic-less mustache files generated from the [OpenApi Generator](client-generationg-resources)
+6. Generate each client codebase using docker [Generate Clients](generate-clients)
+   - Docker will use the latest OpenAPI Generator to generate the clients.
+
+
+>[!NOTE]
+> This dev environment is used to generate the clients source code based on the new or updated eMASS API specificaiton and the OpenAPI generator being used
+> Use Docker to generate the clients codebase
 
 ## Useful Links
 - [GitHub Action Generator](https://github.com/marketplace/actions/generate-client-library-w-the-openapitools-generator)
@@ -19,23 +38,7 @@ This wiki page documents the process of updating the `emass_client` when the eMA
 
 ---
 ## Generate Clients
-
-Ruby (example shows using openapi_generator version 7.9.0)
-```java
-java -jar openapi_generators\openapi-generator-cli-7.9.0.jar generate -i eMASS_API_yaml\eMASSRestOpenApi-v3.22.yaml -g ruby -t templates\ruby -c templates\gem_config.json -o output\ruby\7.9.0
-```
-
-Typescript-axios (example shows using openapi_generator version 7.0.1)
-```java
-java -jar openapi_generators\openapi-generator-cli-7.0.1.jar generate -i yaml\eMASSRestOpenApi-v3.11.yaml -g typescript-axios -t templates\typescript-axios -c templates\typescript_config.json -o output\typescript-axios\7.0.1
-```
-Python (example shows using openapi_generator version 6.6.0)
-```java
-java -jar openapi_generators\openapi-generator-cli-6.6.0.jar generate -i yaml\eMASSRestOpenApi-v3.9.yaml -g python -t templates\python -c templates\python_config.json -o output\python\6.6.0
-```
----
-## Very OpenAPI CLI version used by the process
-Use Docker to generate the clients, run the commands in the directory where the /local path is set – from this directory (D:\2-SourceCode\OpenApi_Tools>)
+Use Docker to generate the clients, run the commands in the directory where the /local path is set [see Local Directory Structure](local-directory-structure)
 
 ### Ruby
 ```shell
@@ -53,4 +56,4 @@ docker run --rm -v %cd%/local:/local openapitools/openapi-generator-cli generate
 
 ## Local Directory Structure
 
-<img align="center" width="450" height="625" src="https://github.com/user-attachments/assets/5fa59e61-bf00-4262-9a94-bb375e346a3f">
+<img align="center" width="650" height="825" src="https://github.com/user-attachments/assets/5fa59e61-bf00-4262-9a94-bb375e346a3f">
