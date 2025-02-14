@@ -14,7 +14,14 @@ This wiki page documents the process of updating the `emass_client` when the eMA
    - These files may need to be updated based on the new logic-less mustache files generated from the [OpenApi Generator](#client-generation-resources)
 6. Generate each client codebase using docker [Generate Clients](#generate-clients)
    - Docker will use the latest OpenAPI Generator to generate the clients.
-
+7. Replace the following files from the local dev env to the local cloned emass_client repo:
+   - API specification file
+   - The output clients (located in the local/out directory)
+   - The generator configuration files
+   - The logic-less templating mustache files, if they were updated
+8. Push the local emass_client to GitHub
+9. Ensure all tests pass
+10. Generate a release ([how-to](https://github.com/mitre/emass_client/wiki/How-to-create-a-release))
 
 >[!NOTE]
 > This dev environment is used to generate the clients source code based on the new or updated eMASS API specificaiton and the OpenAPI generator being used
