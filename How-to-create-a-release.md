@@ -59,10 +59,8 @@ Once the clients are generated and verified that they contain the new API specif
 
 ![image](https://user-images.githubusercontent.com/13986875/191619485-93518d0c-95b9-4e07-86e6-33ab5b13a2ca.png)
 
-* Add the release notes, use the following headers:
-    ## What's New
-      - [Add text here]
-    ## What Changed
+* Add the release notes, use the following header:
+    ## 🆕What's New
       - [Add text here]
 
 * Ensure the `Set as the latest release` option is selected
