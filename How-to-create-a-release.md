@@ -24,7 +24,7 @@ docker pull openapitools/openapi-generator-cli
 ```
 ### To test use:
 To run, we need to bind a local directory to the docker via the -v option.<br>
-The following example mounts the directory `local` located in the current directory (where docker is started). For further information see [this](https://github.com/mitre/emass_client/wiki/Update-%60emass_client%60-with-New-API-Specification)<br>
+The following example mounts the directory `local` located in the current directory (where docker is started). For further information see [Update `emass_client` with New API Specification](https://github.com/mitre/emass_client/wiki/Update-%60emass_client%60-with-New-API-Specification)<br>
 The bound directory is used for all input/output content to include the API specification file, the templates (-t) and the configuration (-c) files.
 
 ```sh
