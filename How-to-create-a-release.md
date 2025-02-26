@@ -1,4 +1,5 @@
 # Pre-Release
+Making necessary updates to the emass_client based on eMASS API specifications
 
 ## Create a Branch
  * Branch from the main
